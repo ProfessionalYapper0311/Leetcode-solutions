@@ -4,8 +4,7 @@ public:
     int countSubstrings(string s) {
         int n = s.size();
 
-        bool t[1001][1001];
-        memset(t, false, sizeof(t));
+    vector<vector<bool>>t(n, vector<bool>(n, false));
 
         int count = 0;
 
