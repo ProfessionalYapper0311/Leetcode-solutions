@@ -20,3 +20,7 @@ public:
         return result;
     }
 };
+
+//loop through each strings comapring it thourhg the first,out of bound and mismatch? return, else push to vector<string>, return result; if size is 0 return "";
+
+//another appraoch is to sort all and then i+1 == i
