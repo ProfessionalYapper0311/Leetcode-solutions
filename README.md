@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0090-subsets-ii) |
 | [0130-surrounded-regions](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0130-surrounded-regions) |
+| [0152-maximum-product-subarray](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0200-number-of-islands](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0212-word-search-ii](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0212-word-search-ii) |
 | [0213-house-robber-ii](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0213-house-robber-ii) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0091-decode-ways](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0091-decode-ways) |
 | [0131-palindrome-partitioning](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0131-palindrome-partitioning) |
+| [0152-maximum-product-subarray](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0213-house-robber-ii](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0213-house-robber-ii) |
 | [0322-coin-change](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0518-coin-change-ii) |
