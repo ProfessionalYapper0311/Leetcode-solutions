@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0127-word-ladder](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0127-word-ladder) |
 | [0133-clone-graph](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0133-clone-graph) |
 | [0208-implement-trie-prefix-tree](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0208-implement-trie-prefix-tree) |
+| [0433-minimum-genetic-mutation](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0433-minimum-genetic-mutation) |
 | [0621-task-scheduler](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0621-task-scheduler) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 ## String
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0208-implement-trie-prefix-tree](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0212-word-search-ii](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0212-word-search-ii) |
+| [0433-minimum-genetic-mutation](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0433-minimum-genetic-mutation) |
 | [0647-palindromic-substrings](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0647-palindromic-substrings) |
 ## Design
 |  |
@@ -247,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0210-course-schedule-ii) |
 | [0322-coin-change](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0322-coin-change) |
 | [0417-pacific-atlantic-water-flow](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0417-pacific-atlantic-water-flow) |
+| [0433-minimum-genetic-mutation](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0433-minimum-genetic-mutation) |
 | [0684-redundant-connection](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0695-max-area-of-island) |
 | [0994-rotting-oranges](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0994-rotting-oranges) |
@@ -312,4 +315,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0127-word-ladder) |
+| [0433-minimum-genetic-mutation](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0433-minimum-genetic-mutation) |
 <!---LeetCode Topics End-->
