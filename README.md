@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0127-word-ladder](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0127-word-ladder) |
 | [0133-clone-graph](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0133-clone-graph) |
 | [0208-implement-trie-prefix-tree](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0208-implement-trie-prefix-tree) |
+| [0242-valid-anagram](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0433-minimum-genetic-mutation](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0433-minimum-genetic-mutation) |
 | [0621-task-scheduler](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0621-task-scheduler) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0208-implement-trie-prefix-tree](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0212-word-search-ii](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0212-word-search-ii) |
+| [0242-valid-anagram](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0433-minimum-genetic-mutation](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0433-minimum-genetic-mutation) |
 | [0647-palindromic-substrings](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0647-palindromic-substrings) |
 ## Design
@@ -207,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
+| [0242-valid-anagram](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0295-find-median-from-data-stream](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0295-find-median-from-data-stream) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0621-task-scheduler](https://github.com/ProfessionalYapper0311/Leetcode-solutions/tree/master/0621-task-scheduler) |
