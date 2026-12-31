@@ -1,38 +1,52 @@
 class Solution {
 public:
+    vector<int> getleftMax(vector<int>& height, int& n) {
+        vector<int> leftmax(n);
 
-vector<int>getleftmax(vector<int>& height, int &n){
-    vector<int>left_max(n);
-    left_max[0] = height[0];
+        leftmax[0] = height[0]; // beyond the bounds curr height is max
 
-    for(int i=1; i<n; i++){
-        left_max[i] = max(left_max[i-1], height[i]);
+        for (int i = 1; i < n; i++) {
+            leftmax[i] = max(leftmax[i - 1], height[i]);
+        } // the max is the either the prev element or the curr height
+
+        return leftmax;
     }
-    return left_max;
-}
 
-vector<int>getrightmax(vector<int>& height, int &n){
-    vector<int>right_max(n);
-    right_max[n-1] = height[n-1];
+    vector<int> getrightMax(vector<int>& height, int& n) {
+        vector<int> rightmax(n);
 
-    for(int i=n-2; i>=0; i--){
-        right_max[i] = max(right_max[i+1], height[i]);
+        rightmax[n - 1] = height[n - 1]; // same for rightmax
+
+        // fill this one in reverse
+        for (int i = n - 2; i >= 0; i--) {
+            rightmax[i] = max(rightmax[i + 1], height[i]);
+        }
+        return rightmax;
     }
-    return right_max;
-}
 
     int trap(vector<int>& height) {
         int n = height.size();
 
-        vector<int>left_max = getleftmax(height, n);
-        vector<int>right_max = getrightmax(height, n);
+        if (n == 0)
+            return 0; // edge case
+
+        vector<int> leftMax =
+            getleftMax(height, n); // func to give us the leftmax
+        vector<int> rightMax =
+            getrightMax(height, n); // func to give us the rightmax
+        // takes the height vector and it's size
 
         int sum = 0;
-        for(int i=0; i<n; i++){
-            int width = 1;
-            int Height = min(left_max[i], right_max[i]) - height[i];
-            sum += (width * Height);
+
+        for (int i = 0; i < n; i++) {
+            int water = min(leftMax[i], rightMax[i]) -
+                        height[i]; // min(l,r) - current heihgt
+            sum += water;          // since width is 1 no need for l*b
         }
+
         return sum;
     }
 };
+
+// note - min(left_max, right_max) - h[i] (current height) for each height
+// left_max array and right_max array for each element
