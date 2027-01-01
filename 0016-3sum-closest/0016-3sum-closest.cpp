@@ -3,9 +3,12 @@ public:
     int threeSumClosest(vector<int>& nums, int target) {
         int n = nums.size(); // size of vector
 
-        int closestSum = 1e5; // arbitrary max value
+        //int closestSum = 1e5; // arbitrary max value
 
         std::sort(begin(nums), end(nums)); //sort then two pointer
+
+        //better appraoch vis cgpt
+        int closestSum = nums[0] + nums[1] + nums[2];
 
         for (int k = 0; k <= n - 3; k++) { // n-3 cause we only need 3 values
             // apply two pointer
